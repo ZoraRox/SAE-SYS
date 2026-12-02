@@ -3,7 +3,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local UserInputService = game:GetService("UserInputService")
 local LocalPlayer = Players.LocalPlayer
 local Lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/ZoraRox/RooxHub/refs/heads/main/test.lua"))()
-local Window = Lib:CreateWindow({ Title = "ROOXHUB", Brand = "ROOXHUB", Tagline = "Invictus" })
+local Window = Lib:CreateWindow({ Title = "ROOXHUB", Brand = "ROOXHUB", Tagline = "Invictus"})
 local CurrentRarityNames = {
     "Common",
     "Uncommon",

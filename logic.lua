@@ -3,7 +3,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local UserInputService = game:GetService("UserInputService")
 local LocalPlayer = Players.LocalPlayer
 local Lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/ZoraRox/RooxHub/refs/heads/main/test.lua"))()
-local Window = Lib:CreateWindow({ Title = "Sphinx", Brand = "Sphinx", Tagline = "BornToLead" })
+local Window = Lib:CreateWindow({ Title = "ROOXHUB", Brand = "ROOXHUB", Tagline = "Invictus" })
 local CurrentRarityNames = {
     "Common",
     "Uncommon",
@@ -966,7 +966,7 @@ local function ClearEspEgg()
     local eggsFolder = workspace:FindFirstChild("Eggs")
     if eggsFolder then
         for _, egg in ipairs(eggsFolder:GetChildren()) do
-            local hl = egg:FindFirstChild("SphinxESP")
+            local hl = egg:FindFirstChild("RooXESP")
             if hl then
                 hl:Destroy()
             end
@@ -977,12 +977,12 @@ local function ClearEspEgg()
         for _, model in ipairs(rareFolder:GetChildren()) do
             local inner = GetRareInnerEgg(model)
             if inner then
-                local hl = inner:FindFirstChild("SphinxESP")
+                local hl = inner:FindFirstChild("RooXESP")
                 if hl then
                     hl:Destroy()
                 end
             end
-            local hl2 = model:FindFirstChild("SphinxESP")
+            local hl2 = model:FindFirstChild("RooXESP")
             if hl2 then
                 hl2:Destroy()
             end
@@ -1018,11 +1018,11 @@ local function EspEggLoop()
                     pass = true
                 end
             end
-            local hl = egg:FindFirstChild("SphinxESP")
+            local hl = egg:FindFirstChild("RooXESP")
             if pass then
                 if not hl then
                     local h = Instance.new("Highlight")
-                    h.Name = "SphinxESP"
+                    h.Name = "RooXESP"
                     h.Adornee = egg
                     h.FillTransparency = 0.5
                     h.OutlineTransparency = 0
@@ -1068,11 +1068,11 @@ local function ClearEspPlayer()
     for _, plr in ipairs(Players:GetPlayers()) do
         local char = plr.Character
         if char then
-            local hl = char:FindFirstChild("SphinxESPPlayer")
+            local hl = char:FindFirstChild("RooXESPPlayer")
             if hl then
                 hl:Destroy()
             end
-            local bill = char:FindFirstChild("SphinxESPBill")
+            local bill = char:FindFirstChild("RooXESPBill")
             if bill then
                 bill:Destroy()
             end
@@ -1092,10 +1092,10 @@ local function EspPlayerLoop()
                 if char then
                     local hrp = char:FindFirstChild("HumanoidRootPart")
                     if hrp then
-                        local hl = char:FindFirstChild("SphinxESPPlayer")
+                        local hl = char:FindFirstChild("RooXESPPlayer")
                         if not hl then
                             local h = Instance.new("Highlight")
-                            h.Name = "SphinxESPPlayer"
+                            h.Name = "RooXESPPlayer"
                             h.Adornee = char
                             h.FillTransparency = 0.6
                             h.OutlineTransparency = 0
@@ -1103,10 +1103,10 @@ local function EspPlayerLoop()
                             h.OutlineColor = Color3.fromRGB(255, 80, 80)
                             h.Parent = char
                         end
-                        local bill = char:FindFirstChild("SphinxESPBill")
+                        local bill = char:FindFirstChild("RooXESPBill")
                         if not bill then
                             local b = Instance.new("BillboardGui")
-                            b.Name = "SphinxESPBill"
+                            b.Name = "RooXESPBill"
                             b.Size = UDim2.new(0, 120, 0, 30)
                             b.StudsOffset = Vector3.new(0, 3, 0)
                             b.AlwaysOnTop = true
